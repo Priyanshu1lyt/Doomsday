@@ -6,7 +6,7 @@ import com.doomsday.gui.ClickGuiScreen;
 import org.lwjgl.glfw.GLFW;
 
 public final class GuiModule extends Module {
-    public GuiModule() { super("GUI", Category.RENDER, GLFW.GLFW_KEY_RIGHT_SHIFT); }
+    public GuiModule() { super("GUI", Category.RENDER, GLFW.GLFW_KEY_O); }
 
     @Override public boolean isHidden() { return true; }
 

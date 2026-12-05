@@ -6,7 +6,7 @@
 3. Jar: build/libs/doomsday-client-0.1.0.jar -> mods folder (needs Fabric Loader + Fabric API, Java 21).
 
 ## Use
-- RIGHT SHIFT opens the GUI. Left click toggles, right click binds a key, middle click expands settings.
+- Press O to open the GUI. Left click toggles, right click binds a key, middle click expands settings.
 - Bottom-left box filters modules; on the Configs tab it is the name for "Save as".
 - Configs: .minecraft/config/doomsday/*.json.
 - Self-destruct is a soft unload: modules off, callbacks inert.
